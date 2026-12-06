@@ -55,4 +55,3 @@ Commands are case sensitive. ADD works, add does not.
 
 - Nothing in the Serial Monitor: check 9600 baud and Newline.
 - Unknown command: check spelling and capital letters.
-- Board keeps restarting after reboot: some clone boards have an old bootloader. Upload any other sketch to fix it.
