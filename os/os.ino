@@ -1,4 +1,4 @@
-// MiniOS for Arduino UNO
+// MiniOS for Arduino UNO by Arhan(quietpin)
 // A tiny command system for learning about pins, memory and voltage.
 // Serial Monitor settings: baud 9600, line ending "Newline".
 
